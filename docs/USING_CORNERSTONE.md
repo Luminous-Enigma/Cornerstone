@@ -14,6 +14,8 @@ This repo follows Cornerstone: https://github.com/Luminous-Enigma/Cornerstone
 - Safety rule: an agent can read and draft; a person approves anything that changes, spends,
   sends, or deletes.
 - Style (docs/STYLE.md): American English, plain words, honest reporting.
+- App defaults (docs/APP_DEFAULTS.md): themes come from Soul Mark Themes; copyright is
+  Luminous Enigma.
 Put the Baseline Rule checklist in every plan and pull request.
 ```
 
@@ -24,6 +26,7 @@ The same text is in [`templates/CLAUDE-snippet.md`](../templates/CLAUDE-snippet.
 - Every plan and pull request: the **Agent-ready** checklist from
   [`BASELINE_RULE.md`](BASELINE_RULE.md).
 - Apps: the **Agent surface** template from [`AGENT_READY.md`](AGENT_READY.md).
+- Apps: the **App defaults** checklist from [`APP_DEFAULTS.md`](APP_DEFAULTS.md).
 - Before going public: the template from [`GOING_PUBLIC.md`](GOING_PUBLIC.md).
 
 ## 3. Copy the pieces the repo needs
