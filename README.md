@@ -15,7 +15,7 @@ Any repo can follow it, public or private, by pointing to it.
 | [Agent-ready apps](docs/AGENT_READY.md)                         | What apps add on top: the Agent Contract, the doors, the effects, and gates AG1 to AG9          |
 | [Going Public](docs/GOING_PUBLIC.md)                            | The checklist and gates every repo passes before it is made public                              |
 | [Style and working rules](docs/STYLE.md)                        | American English, plain words, honest reporting, prove claims, never weaken a test              |
-| [App defaults](docs/APP_DEFAULTS.md)                            | Every app offers Soul Mark Themes; the copyright holder is Luminous Enigma                      |
+| [App defaults](docs/APP_DEFAULTS.md)                            | Every app offers Soul Mark Themes, refreshes by itself; copyright: Luminous Enigma              |
 
 ## Using it
 
