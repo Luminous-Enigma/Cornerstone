@@ -40,6 +40,29 @@ The copyright holder for everything made under Cornerstone is **Luminous Enigma*
 - Changing a license, adding a CLA, or claiming anything as "proprietary" needs the owner's
   go-ahead.
 
+## 4. Live refresh: screens update by themselves
+
+**In force since November 30, 2026, by the owner's decision** ("it needs to be a permanent aspect
+of all our apps from now on").
+
+When an app's data changes, whoever changed it (an AI agent through MCP or the CLI, another app,
+another device, a background job), every screen showing that data updates by itself, within
+seconds, with no manual refresh.
+
+- **The server says when something changed.** It offers a change signal the app can wait on:
+  a held request that answers the moment anything changes (for example
+  `GET /api/changes?since=<stamp>&wait=50`), or a push. Not a timer every few minutes.
+- **The app reloads only what moved** (the list, the open item, a job's status), and shows a short,
+  quiet "Updated".
+- **Never overwrite what the person is typing.** If the text they are editing changes elsewhere,
+  keep their words and offer the new version.
+- **Pause in the background, look again on return.** Stop waiting while the app is hidden, and
+  check at once when it comes back.
+- **Offline is not an error.** Keep trying, a little slower each time, and say once that it can't
+  reach the server.
+- **Agents count.** An agent's change must reach the person's screen as fast as their own tap does;
+  it is the main reason this rule exists.
+
 ## Checklist for every app plan
 
 ```
@@ -47,6 +70,7 @@ The copyright holder for everything made under Cornerstone is **Luminous Enigma*
 - [ ] Agent-ready per the Baseline Rule checklist
 - [ ] Settings → Theme offers every ready Soul Mark theme, through the engine; version pinned
 - [ ] Theme readable and settable by agents (CLI / MCP / deep link)
+- [ ] Live refresh: screens update by themselves when the data changes, an agent's change included
 - [ ] Copyright (c) <year> Luminous Enigma in LICENSE (or "all rights reserved" until chosen)
       and on the About screen
 ```
