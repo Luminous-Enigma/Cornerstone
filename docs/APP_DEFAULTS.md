@@ -20,6 +20,9 @@ choice.
   "Mark it with your own taste" below, About at the bottom.
 - **Every Soul Mark theme that is ready** is offered (for example Solid Tones, Gradients, Neon,
   Glass), and new ones are added as they ship.
+- **Full settings, not a sample:** each family offers every setting and ability the Soul Mark
+  standard lists (Soul-Mark-Themes `docs/STANDARD.md`), in the same order and words. A first
+  install or an update isn't done until the app passes that checklist.
 - **Use the Soul Mark engine, don't copy colors by hand.** The app calls the engine (or its
   exported CSS, JSON or design tokens), so the readability guard keeps every text at WCAG AA.
   Pin the version the app uses, and record where the copy came from.
@@ -69,6 +72,7 @@ seconds, with no manual refresh.
 ## App defaults (per Cornerstone docs/APP_DEFAULTS.md)
 - [ ] Agent-ready per the Baseline Rule checklist
 - [ ] Settings → Theme offers every ready Soul Mark theme, through the engine; version pinned
+- [ ] Soul Mark passes the standard's checklist (Soul-Mark-Themes docs/STANDARD.md) for every family
 - [ ] Theme readable and settable by agents (CLI / MCP / deep link)
 - [ ] Live refresh: screens update by themselves when the data changes, an agent's change included
 - [ ] Copyright (c) <year> Luminous Enigma in LICENSE (or "all rights reserved" until chosen)
