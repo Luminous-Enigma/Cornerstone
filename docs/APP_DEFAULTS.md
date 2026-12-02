@@ -66,6 +66,13 @@ seconds, with no manual refresh.
 - **Agents count.** An agent's change must reach the person's screen as fast as their own tap does;
   it is the main reason this rule exists.
 
+## 5. Settings pages: a pinned header
+
+Every settings page keeps its header pinned at the top while the page scrolls (owner, 2 Dec 2026):
+a back arrow on the left (on every page below the first) and the page's name beside it. Where you
+are and the way back stay in reach and in sight. The header takes the theme's top-bar look (on
+Soul Mark: Glass, the same glass as the bars).
+
 ## Checklist for every app plan
 
 ```
@@ -75,6 +82,7 @@ seconds, with no manual refresh.
 - [ ] Soul Mark passes the standard's checklist (Soul-Mark-Themes docs/STANDARD.md) for every family
 - [ ] Theme readable and settable by agents (CLI / MCP / deep link)
 - [ ] Live refresh: screens update by themselves when the data changes, an agent's change included
+- [ ] Settings pages: back arrow and page name pinned at the top while scrolling
 - [ ] Copyright (c) <year> Luminous Enigma in LICENSE (or "all rights reserved" until chosen)
       and on the About screen
 ```
