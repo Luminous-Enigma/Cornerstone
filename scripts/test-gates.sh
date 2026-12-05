@@ -286,7 +286,11 @@ def _(r): pass
             "only in GitHub Actions secrets (item 3), code review, and rotation if one ever leaks.")
 def _(r): r.write("auth.js", 'const t = "ghp_" + "' + rnd(36) + '";\n'); r.commit()
 @case("GP3", 12, "a key for a service with no dedicated rule (generic api_key)", needs="gitleaks")
-def _(r): r.write("client.py", f'API_KEY = "{rnd(20, string.ascii_lowercase)}{rnd(12, string.digits)}{rnd(8, string.ascii_uppercase)}"\n'); r.commit()
+def _(r):
+    # Letters with no vowels and no y, so the random key can never spell one of gitleaks' stopwords
+    # ("next", "feed"...), which would make its generic rule skip the key and this case miss by chance.
+    consonants = "bcdfghjklmnpqrstvwxz"
+    r.write("client.py", f'API_KEY = "{rnd(20, consonants)}{rnd(12, string.digits)}{rnd(8, consonants.upper())}"\n'); r.commit()
 @case("GP3", 13, "a scanner older than the minimum version")
 def _(r):
     shim = tempfile.mkdtemp(prefix="gate-shim-")
