@@ -77,6 +77,10 @@ This holds for every menu, not only Settings (owner, 5 Dec 2026): any page that 
 depth, including menus laid over a game or a player, keeps its name and its way back (Back, or
 Back to the game) pinned at the top while the rest scrolls under it.
 
+Why (owner, 9 Dec 2026): "so the user can always know exactly where they're at. Ease of
+Navigation through the app. Core principle for quality apps." The header floats over the page;
+it never scrolls away with it.
+
 ## Checklist for every app plan
 
 ```
