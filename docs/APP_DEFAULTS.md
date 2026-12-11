@@ -73,6 +73,14 @@ a back arrow on the left (on every page below the first) and the page's name bes
 are and the way back stay in reach and in sight. The header takes the theme's top-bar look (on
 Soul Mark: Glass, the same glass as the bars).
 
+This holds for every menu, not only Settings (owner, 5 Dec 2026): any page that scrolls, at any
+depth, including menus laid over a game or a player, keeps its name and its way back (Back, or
+Back to the game) pinned at the top while the rest scrolls under it.
+
+Why (owner, 9 Dec 2026): "so the user can always know exactly where they're at. Ease of
+Navigation through the app. Core principle for quality apps." The header floats over the page;
+it never scrolls away with it.
+
 ## Checklist for every app plan
 
 ```
@@ -82,7 +90,7 @@ Soul Mark: Glass, the same glass as the bars).
 - [ ] Soul Mark passes the standard's checklist (Soul-Mark-Themes docs/STANDARD.md) for every family
 - [ ] Theme readable and settable by agents (CLI / MCP / deep link)
 - [ ] Live refresh: screens update by themselves when the data changes, an agent's change included
-- [ ] Settings pages: back arrow and page name pinned at the top while scrolling
+- [ ] Every menu page, at any depth: back and page name pinned at the top while scrolling
 - [ ] Copyright (c) <year> Luminous Enigma in LICENSE (or "all rights reserved" until chosen)
       and on the About screen
 ```
