@@ -16,6 +16,7 @@ Any repo can follow it, public or private, by pointing to it.
 | [Going Public](docs/GOING_PUBLIC.md)                            | The checklist and gates every repo passes before it is made public                              |
 | [Style and working rules](docs/STYLE.md)                        | American English, plain words, honest reporting, prove claims, never weaken a test              |
 | [App defaults](docs/APP_DEFAULTS.md)                            | Every app offers Soul Mark Themes, refreshes by itself; copyright: Luminous Enigma              |
+| [Event log](docs/EVENT_LOG.md)                                  | Every app logs what it does and watches itself, so a problem can be seen, not guessed           |
 
 ## Using it
 
