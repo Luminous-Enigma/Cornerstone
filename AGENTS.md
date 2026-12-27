@@ -13,6 +13,9 @@ Cornerstone is the rulebook other repos follow. When you work in **any** repo th
 4. **App defaults** ([`docs/APP_DEFAULTS.md`](docs/APP_DEFAULTS.md)): every app offers the Soul
    Mark Themes suite as its theme choice, every screen refreshes by itself when its data changes
    (an agent's change included), and the copyright holder is Luminous Enigma.
+5. **Event log** ([`docs/EVENT_LOG.md`](docs/EVENT_LOG.md)): every app, existing ones included,
+   logs what it does and watches itself for crashes, freezes and stuck steps. If the app you are
+   working on doesn't have it, add it before any new feature.
 
 If a repo you work in doesn't point here yet, propose adding
 [`templates/CLAUDE-snippet.md`](templates/CLAUDE-snippet.md) to its `CLAUDE.md` or `AGENTS.md`.

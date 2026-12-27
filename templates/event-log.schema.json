@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Luminous-Enigma/Cornerstone/blob/main/templates/event-log.schema.json",
+  "title": "Event log line",
+  "description": "One line of an app's event log (docs/EVENT_LOG.md). What happened, never what was in it.",
+  "type": "object",
+  "required": ["v", "t", "up", "run", "n", "build", "level", "area", "event"],
+  "additionalProperties": false,
+  "properties": {
+    "v": { "const": 1, "description": "Version of this format." },
+    "t": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$", "description": "When, in UTC." },
+    "up": { "type": "integer", "minimum": 0, "description": "Milliseconds on a clock that never jumps, for order and durations." },
+    "run": { "type": "string", "pattern": "^[0-9a-f]{8}$", "description": "Which run of the app; new and random at each start." },
+    "n": { "type": "integer", "minimum": 1, "description": "The event's number in its run. A gap means lines were lost." },
+    "build": { "type": "integer", "minimum": 0, "description": "The app's build number." },
+    "level": { "enum": ["info", "warn", "error", "fatal"], "description": "fatal: the app closed because of it." },
+    "area": { "$ref": "#/$defs/code", "description": "Which part of the app." },
+    "event": { "$ref": "#/$defs/code", "description": "What happened: a stable code from the app's list." },
+    "data": {
+      "type": "object",
+      "maxProperties": 12,
+      "propertyNames": { "$ref": "#/$defs/code" },
+      "additionalProperties": {
+        "anyOf": [
+          { "type": "number" },
+          { "type": "boolean" },
+          { "$ref": "#/$defs/code" }
+        ]
+      },
+      "description": "Small details: numbers, yes/no, or codes from the app's list. Never free text."
+    },
+    "error": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "type": "string", "pattern": "^[A-Za-z_$][A-Za-z0-9_.$]{0,119}$", "description": "The error's type. Its message is never logged: it can quote private text." },
+        "at": {
+          "type": "array",
+          "maxItems": 12,
+          "items": { "type": "string", "pattern": "^[A-Za-z0-9_.$<>-]{1,160}:-?\\d+$" },
+          "description": "Places in the code, innermost first, as Class.method:line."
+        }
+      }
+    }
+  },
+  "$defs": {
+    "code": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,39}$" }
+  }
+}

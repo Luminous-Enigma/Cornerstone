@@ -81,6 +81,13 @@ Why (owner, 9 Dec 2026): "so the user can always know exactly where they're at. 
 Navigation through the app. Core principle for quality apps." The header floats over the page;
 it never scrolls away with it.
 
+## 6. An event log and watcher
+
+**In force since December 27, 2026, by the owner's decision.** Every app, new and existing, writes
+down what it does and watches itself for crashes, freezes, stuck steps and screens that say
+something untrue, so a problem can be seen after the fact instead of guessed at. What to log, what
+never to log, and how to prove it works: [`EVENT_LOG.md`](EVENT_LOG.md).
+
 ## Checklist for every app plan
 
 ```
@@ -91,6 +98,7 @@ it never scrolls away with it.
 - [ ] Theme readable and settable by agents (CLI / MCP / deep link)
 - [ ] Live refresh: screens update by themselves when the data changes, an agent's change included
 - [ ] Every menu page, at any depth: back and page name pinned at the top while scrolling
+- [ ] Event log and watcher per docs/EVENT_LOG.md, its checklist done; the six planted failures caught
 - [ ] Copyright (c) <year> Luminous Enigma in LICENSE (or "all rights reserved" until chosen)
       and on the About screen
 ```

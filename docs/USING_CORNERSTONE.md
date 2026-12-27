@@ -16,6 +16,8 @@ This repo follows Cornerstone: https://github.com/Luminous-Enigma/Cornerstone
 - Style (docs/STYLE.md): American English, plain words, honest reporting.
 - App defaults (docs/APP_DEFAULTS.md): themes come from Soul Mark Themes; copyright is
   Luminous Enigma.
+- Event log (docs/EVENT_LOG.md): the app logs what it does and watches itself for crashes, freezes
+  and stuck steps; never private text; nothing leaves the device without a tap.
 Put the Baseline Rule checklist in every plan and pull request.
 ```
 
@@ -27,6 +29,7 @@ The same text is in [`templates/CLAUDE-snippet.md`](../templates/CLAUDE-snippet.
   [`BASELINE_RULE.md`](BASELINE_RULE.md).
 - Apps: the **Agent surface** template from [`AGENT_READY.md`](AGENT_READY.md).
 - Apps: the **App defaults** checklist from [`APP_DEFAULTS.md`](APP_DEFAULTS.md).
+- Apps: the **Event log** checklist from [`EVENT_LOG.md`](EVENT_LOG.md).
 - Before going public: the template from [`GOING_PUBLIC.md`](GOING_PUBLIC.md).
 
 ## 3. Copy the pieces the repo needs
@@ -39,6 +42,7 @@ The same text is in [`templates/CLAUDE-snippet.md`](../templates/CLAUDE-snippet.
 | Dependency updates         | `templates/github/dependabot.yml`                                                                                            |
 | Signed Android releases    | `templates/github/workflows/release.yml`                                                                                     |
 | An app's agent surface     | `templates/agent-contract.json`                                                                                              |
+| An app's event log         | `templates/event-log.schema.json`                                                                                            |
 | Copies of private code     | `templates/SHARED_SOURCES.md`                                                                                                |
 | A skill for AI agents      | `templates/SKILL.md`                                                                                                         |
 | A new agent-ready project  | `templates/agent-ready-starter/` (copy the whole folder)                                                                     |
